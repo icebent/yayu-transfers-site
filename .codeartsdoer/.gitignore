@@ -1,0 +1,9 @@
+.codeartsdoer/
+temp/
+agent-team/
+agents/
+mcp/
+rule/
+skills/
+.merkle-snapshot.json
+mem-exp-config.json
