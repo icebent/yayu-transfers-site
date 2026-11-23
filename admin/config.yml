@@ -1,0 +1,32 @@
+backend:
+  name: github
+  repo: icebent/yayu-transfers-site
+  branch: main
+  base_url: https://www.yayutransfers.com
+  auth_endpoint: api/auth
+locale: zh_Hans
+media_folder: assets/uploads
+public_folder: /assets/uploads
+site_url: https://www.yayutransfers.com
+collections:
+  - name: pages
+    label: 网站内容
+    editor:
+      preview: false
+    files:
+      - name: home
+        label: 首页
+        file: content/home.json
+        format: json
+        fields:
+          - {label: "首页简介", name: hero_intro, widget: text}
+          - {label: "首页询价按钮", name: hero_button, widget: string}
+          - {label: "首页拱形大图（可选）", name: hero_image, widget: image, required: false}
+          - {label: "特色案例图片", name: feature_image, widget: image}
+          - {label: "特色案例图片说明", name: feature_caption, widget: string}
+          - {label: "特色案例简介", name: feature_intro, widget: text}
+          - {label: "联系邮箱", name: contact_email, widget: string}
+          - {label: "产品图 · Rhinestone Transfers", name: product_1, widget: image}
+          - {label: "产品图 · Vinyl & Heat-Transfer Film", name: product_2, widget: image}
+          - {label: "产品图 · Glitter & Korean Transfers", name: product_3, widget: image}
+          - {label: "产品图 · Floor & Car Decals", name: product_4, widget: image}
